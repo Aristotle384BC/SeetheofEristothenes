@@ -1,0 +1,1 @@
+A program that lists all prime number from 2 to a user entered number utilizing the seethe of Eratosthenes.
